@@ -71,11 +71,11 @@
         <article class="project-section">
           <h3>OsmiTrader Options (2026)</h3>
           <div class="project-content" id="project-osmitrader-options">
-            <p>Curve manager window</p>
+            <p>The management window displays implied vol by strike, bid/ask IV and theo IV. It also shows historical values, as seen at the 8350P in the image below. From the curve manager, the user can enable automated quoting with a user defined offset, max lots and lot size, and choose from a variety of offset strategies including static vega, dime best bid/ask and copy half spread. clicking the up and down arrows, the user can manually shift the theo IV for that strike.</p>
             <img src="./assets/osmi_curves2.png" loading="lazy" alt="OsmiTrader Options curves">
-            <p>Options sheets</p>
+            <p>The sheets display greeks, net positions and position delta. By clicking the 'D' button, the user can launch a depth ladder for that instrument to click trade.</p>
             <img src="./assets/osmi_sheets.png" loading="lazy" alt="OsmiTrader Options sheets">
-            <p>Risk</p>
+            <p>The portfolio window (left) displays net position and delta for all holdings. The slide matrix shows the effect on PnLs and greeks of 1, 2 and 3 point moves in the underlying, assuming no change in positions. The synth PnL window (right) shows synthetic PnL, which is theoretical PnL marked to theo (pts).</p>
             <img src="./assets/osmi_port.png" loading="lazy" alt="OsmiTrader Options portfolio">
           </div>
         </article>
@@ -370,8 +370,8 @@ const auto value = agent.QValue(0, action);</code></pre>
         <article class="project-section">
           <h3>Osmi Liquidator</h3>
           <div class="project-content" id="project-liquidator">
-            <p>Liquidator serves as a node-based algo builder and quoter similar to Trading Technologies Algo Design Lab (ADL). It’s a fallback for a deprecation that may prevent me from using OsmiTrader, which relies on specific ISVs for routing. Liquidator uses the Microsoft COM interop library to communicate with software that supports it, usually for the purpose of trading through Excel RTD. For example, Liquidator works with Trading Technologies to provide theo prices and offsets to TT autoTraders and MM algos as well as Stellar RTD. It can also be used for fully automated trading when used with other platforms such as Rithmic Trader and CQG. The strategies are saved to .strategy and can then be run in the executor windows with the ability to adjust public parameters. Thanks to Komorra for providing the node control library as OSS (https://github.com/komorra).</p>
-            <p>Liquidator has sub-par latency due to the nature of its design but is great for prototyping.</p>
+            <p>Liquidator serves as a node-based algo builder and quoter similar to Trading Technologies Algo Design Lab (ADL). Liquidator uses the Microsoft COM interop library to communicate with software that supports it, usually for the purpose of trading through Excel RTD. For example, Liquidator works with Trading Technologies to provide theo prices and offsets to TT autoTraders and MM algos as well as Stellar RTD. It can also be used for fully automated trading when used with other platforms such as Rithmic Trader and CQG. The strategies are saved to .strategy and can then be run in the executor windows with the ability to adjust public parameters. Thanks to Komorra for providing the node control library as OSS (https://github.com/komorra).</p>
+            <p>Liquidator has sub-par latency due to the nature of its design but is great for prototyping and messing around with formulas.</p>
             <img src="https://cdn.grapesjs.com/workspaces/cm9zo2rjo13js4wxdezvi9al6/assets/b67dd616-ea91-47c6-a53a-55dfa480d464__nodes.png" loading="lazy" alt="Osmi Liquidator node editor">
             <img src="https://cdn.grapesjs.com/workspaces/cm9zo2rjo13js4wxdezvi9al6/assets/e0b3ecde-9e91-4eb5-8c68-7d50cf066c17__windows.png" loading="lazy" alt="Osmi Liquidator executor windows">
           </div>
